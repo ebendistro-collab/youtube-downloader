@@ -1,0 +1,38 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Backups & editor junk
+*.bak
+*.orig
+*.tmp
+*-backup-*/
+.vscode/
+.idea/
+.DS_Store
+
+# Local databases, logs & secrets
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.log
+.env
+cookies*.txt
+
+# Partial or test media downloads
+.partial/
+*.part
+*.ytdl
+*.mp4
+*.mp3
+*.mkv
+*.webm
+
+# Packaging output
+build/
+dist/
+Component-*.md
